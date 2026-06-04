@@ -1,16 +1,95 @@
-## Hi there 👋
+# Hi, I'm Mehana 👋
 
-<!--
-**Mehanamurugan/Mehanamurugan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Science & AI Portfolio
 
-Here are some ideas to get you started:
+### Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Supervised Learning
+- Loan Approval Prediction using Classification
+- House Price Prediction using Regression
+
+#### Unsupervised Learning
+- Customer Segmentation using Clustering
+
+### Deep Learning
+
+#### Artificial Neural Networks (ANN)
+- Customer Churn Prediction
+
+#### Convolutional Neural Networks (CNN)
+- Brain Tumor Detection
+
+### Natural Language Processing (NLP)
+
+#### Text Classification
+- IMDb Sentiment Analysis
+
+#### Conversational AI
+- NLP Chatbot using NLTK
+
+### Large Language Models (LLM)
+
+#### AI Career Assistant
+- Enisteen AI Interview & Career Coach
+  - Career Guidance
+  - Roadmap Generator
+  - Mock Interview System
+  - Voice Assistant
+  - Voice Mock Interview
+  - Chat History Storage
+
+---
+
+## Technical Skills
+
+### Programming
+- Python
+
+### Machine Learning
+- Classification
+- Regression
+- Clustering
+- Model Evaluation
+
+### Deep Learning
+- ANN
+- CNN
+- TensorFlow
+- Keras
+
+### Natural Language Processing
+- NLTK
+- Text Preprocessing
+- Sentiment Analysis
+- Chatbot Development
+
+### Large Language Models
+- LangChain
+- Groq API
+- Prompt Engineering
+- Conversational AI
+- Speech-to-Text
+- Text-to-Speech
+
+### Data Science Libraries
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-Learn
+
+---
+
+## Currently Learning
+
+### LLM & Generative AI
+- Retrieval-Augmented Generation (RAG)
+- Vector Databases
+- Embeddings
+- Advanced LangChain
+- AI Agents
+
+---
+
+## Career Objective
+
+Aspiring Data Scientist with hands-on experience in Machine Learning, Deep Learning, NLP, and Large Language Models. Passionate about building AI-powered applications and solving real-world problems through data-driven solutions.
