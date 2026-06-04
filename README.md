@@ -2,6 +2,10 @@
 
 ## Data Science & AI Portfolio
 
+## Career Objective
+
+Aspiring Data Scientist with hands-on experience in Machine Learning, Deep Learning, NLP, and Large Language Models. Passionate about building AI-powered applications and solving real-world problems through data-driven solutions.
+
 ### Machine Learning
 
 #### Supervised Learning
@@ -90,6 +94,4 @@
 
 ---
 
-## Career Objective
 
-Aspiring Data Scientist with hands-on experience in Machine Learning, Deep Learning, NLP, and Large Language Models. Passionate about building AI-powered applications and solving real-world problems through data-driven solutions.
