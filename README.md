@@ -49,6 +49,14 @@ Aspiring Data Scientist with hands-on experience in Machine Learning, Deep Learn
 ### Programming
 - Python
 
+### Data Analytics & Visualization
+- Tableau
+- Power BI
+- Data Cleaning & Transformation
+- Dashboard Development
+- Data Visualization & Storytelling
+- KPI Reporting
+
 ### Machine Learning
 - Classification
 - Regression
